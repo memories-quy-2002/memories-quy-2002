@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://quy-engineering-portfolio.memories2002.chatgpt.site/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.nguyenmanhphuquy.info/"><strong>Explore my portfolio ↗</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/memories2002/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
   <a href="mailto:manhphuquynguyen@gmail.com"><strong>Email ↗</strong></a>
 </p>
@@ -79,6 +79,6 @@ A cinema booking concept. Its source repository is **private** and the current a
 
 I'm open to **full-stack, backend, and software engineering opportunities**.
 
-**[Portfolio ↗](https://quy-engineering-portfolio.memories2002.chatgpt.site/)** &nbsp; · &nbsp; **[LinkedIn ↗](https://www.linkedin.com/in/memories2002/)** &nbsp; · &nbsp; **[Email ↗](mailto:manhphuquynguyen@gmail.com)**
+**[My engineering portfolio ↗](https://www.nguyenmanhphuquy.info/)** &nbsp; · &nbsp; **[LinkedIn ↗](https://www.linkedin.com/in/memories2002/)** &nbsp; · &nbsp; **[Email ↗](mailto:manhphuquynguyen@gmail.com)**
 
 <p align="center"><sub>Thoughtful engineering. Continuous learning.</sub></p>
