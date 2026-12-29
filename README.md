@@ -23,6 +23,42 @@ I work with **TypeScript, React, Node.js, and NestJS**. I completed a **Fresher 
 
 I care about **clear architecture, practical trade-offs, meaningful tests, and continuous learning**.
 
+## Core stack
+
+**Primary:** React · Next.js · TypeScript · Node.js · NestJS  
+**Also used:** PostgreSQL · MySQL · Prisma · REST APIs · testing and CI  
+**Foundational:** Python for ML and Data Engineering · basic C++
+
+## Selected projects
+
+### Digital-E Shop
+*Electronics commerce · Graduation project, independently maintained*
+
+A storefront and admin dashboard for product discovery, checkout, inventory, payments, and order management.
+
+**[GitHub ↗](https://github.com/memories-quy-2002/digital-e-shop)** · **[Live demo ↗](https://digital-e.vercel.app/)** · **[Engineering case study ↗](https://www.nguyenmanhphuquy.info/case-studies/digital-e-shop/)** · **[CI ↗](https://github.com/memories-quy-2002/digital-e-shop/actions/workflows/ci.yml)** · **[Guided demo ↗](https://github.com/memories-quy-2002/digital-e-shop/blob/main/docs/DEMO.md)**
+
+### Food Recipes
+*Recipe platform · Internship-origin project, independently maintained*
+
+A recipe platform connecting discovery, meal planning, shopping lists, pantry management, and cooking history.
+
+**[GitHub ↗](https://github.com/memories-quy-2002/Food-recipes)** · **[Live demo ↗](https://foodrecipes1.vercel.app/)** · **[Engineering case study ↗](https://www.nguyenmanhphuquy.info/case-studies/food-recipes/)** · **[Quality gates ↗](https://github.com/memories-quy-2002/Food-recipes/actions/workflows/quality-gates.yml)**
+
+### eCoffee
+*Coffee-franchise supply chain · Three-person team mock project at FPT Software*
+
+Contributed to four of 13 functional modules: Warehouse, Inventory, Supplier, and Franchise.
+
+**[Project website ↗](https://ecoffee.cloud/)**
+
+### Cinema Booking
+*Coursework / early development*
+
+A cinema booking concept. Its source repository is private and the current application remains at an early scaffold stage.
+
+**Stack:** React · TypeScript · Vite · *Private repository*
+
 ## Experience
 
 ### FPT Software · Fresher Node.js Developer
@@ -35,50 +71,7 @@ Contributed to four of 13 functional modules—Warehouse, Inventory, Supplier, a
 
 Built and maintained responsive React interfaces, and contributed to frontend defect, performance, and accessibility improvements.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 640px)" srcset="./assets/tech-stack-mobile.svg" />
-    <img src="./assets/tech-stack-visual.svg" alt="Centered technology stack featuring 17 actual technology logos grouped under Languages and Backend, Frontend, Data and Messaging, and Tools and Testing." width="100%" />
-  </picture>
-</p>
-
-<p align="center"><sub>Technology icons: <a href="https://github.com/devicons/devicon">Devicon</a> v2.17.0 (MIT); logos belong to their respective owners.</sub></p>
-
-## Selected projects
-
-### 01 · Digital-E Shop
-*Full-stack e-commerce · Graduation project, independently maintained*
-
-An electronics storefront and admin dashboard for product discovery, checkout, inventory, payments, and order management.
-
-**Stack:** React · TypeScript · NestJS · MySQL · Firebase
-
-**[GitHub ↗](https://github.com/memories-quy-2002/digital-e-shop)** &nbsp; · &nbsp; **[Live demo ↗](https://digital-e.vercel.app/)**
-
-### 02 · Food Recipes
-*Full-stack recipe platform · Internship-origin project, independently maintained*
-
-A connected cooking workspace for recipe discovery, meal planning, shopping lists, pantry management, and cooking history.
-
-**Stack:** React · NestJS · PostgreSQL · Prisma · TanStack Query
-
-**[GitHub ↗](https://github.com/memories-quy-2002/Food-recipes)** &nbsp; · &nbsp; **[Live demo ↗](https://foodrecipes1.vercel.app/)**
-
-### 03 · eCoffee
-*Coffee franchise supply chain · Team mock project at FPT Software*
-
-A service-based franchise mock system. My contributions focused on four of 13 functional modules: **Warehouse, Inventory, Supplier, and Franchise**.
-
-**Stack:** NestJS · PostgreSQL · Kafka · gRPC
-
-**[Project website ↗](https://ecoffee.cloud/)**
-
-### 04 · Cinema Booking
-*Cinema management · Coursework / early development*
-
-A cinema booking concept. Its source repository is **private** and the current application remains at an early scaffold stage.
-
-**Stack:** React · TypeScript · Vite · *Private repository*
+<p align="center"><sub>Currently pursuing a Master's in Computer Science at HCMUT.</sub></p>
 
 ## Current focus
 
