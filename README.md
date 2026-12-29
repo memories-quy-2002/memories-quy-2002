@@ -28,7 +28,7 @@ I care about **clear architecture, practical trade-offs, meaningful tests, and c
 ### FPT Software · Fresher Node.js Developer
 *Apr–Oct 2026*
 
-Contributed to four services in a 13-service coffee-franchise supply-chain mock project with a three-person Scrum team.
+Contributed to four functional modules—Warehouse, Inventory, Supplier, and Franchise—in a 13-service coffee-franchise supply-chain mock project with a three-person Scrum team.
 
 ### TMA Solutions · Front-end Developer Intern
 *Sep–Dec 2023*
@@ -67,7 +67,7 @@ A connected cooking workspace for recipe discovery, meal planning, shopping list
 ### 03 · eCoffee
 *Coffee franchise supply chain · Team mock project at FPT Software*
 
-A service-based franchise mock system. My contributions focused on the **Warehouse, Inventory, Supplier, and Franchise** backend services.
+A service-based franchise mock system. My contributions focused on the **Warehouse, Inventory, Supplier, and Franchise** functional modules.
 
 **Stack:** NestJS · PostgreSQL · Kafka · gRPC
 
