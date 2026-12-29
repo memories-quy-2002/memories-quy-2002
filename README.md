@@ -2,12 +2,13 @@
   <picture>
     <source media="(max-width: 640px)" srcset="./assets/hero-mobile.svg" />
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero.svg" />
-    <img src="./assets/tech-universe-hero-v2.gif" alt="Nguyen Manh Phu Quy — Full-stack Developer. Tech Universe banner." width="100%" />
+    <img src="./assets/hero.svg" alt="Nguyen Manh Phu Quy - Full-stack Developer. Tech Universe banner." width="100%" />
   </picture>
 </p>
 
 <p align="center">
   <a href="https://www.nguyenmanhphuquy.info/"><strong>Explore my portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.nguyenmanhphuquy.info/assets/documents/NguyenManhPhuQuy_SoftwareEngineer_CV.pdf"><strong>View CV ↗</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/memories2002/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
   <a href="mailto:manhphuquynguyen@gmail.com"><strong>Email ↗</strong></a>
 </p>
@@ -18,54 +19,59 @@
 
 I'm **Nguyen Manh Phu Quy**, a full-stack developer interested in building software that works well at every layer — from intuitive interfaces to reliable backend services.
 
-I work with **TypeScript, React, Node.js, and NestJS**. My experience spans frontend development at **TMA Solutions** and backend-focused work at **FPT Software**. I'm currently pursuing a **Master's in Computer Science at HCMUT**.
+I work with **TypeScript, React, Node.js, and NestJS**. I completed a **Fresher Node.js Developer** role at **FPT Software** and a **Front-end Developer internship** at **TMA Solutions**. I'm currently pursuing a **Master's in Computer Science at HCMUT**.
 
 I care about **clear architecture, practical trade-offs, meaningful tests, and continuous learning**.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 640px)" srcset="./assets/tech-stack-mobile.svg" />
-    <img src="./assets/tech-stack-visual.svg" alt="Centered technology stack featuring 17 actual technology logos grouped under Languages and Backend, Frontend, Data and Messaging, and Tools and Testing." width="100%" />
-  </picture>
-</p>
+## Core stack
 
-<p align="center"><sub>Technology icons: <a href="https://github.com/devicons/devicon">Devicon</a> v2.17.0 (MIT); logos belong to their respective owners.</sub></p>
+**Primary:** React · Next.js · TypeScript · Node.js · NestJS  
+**Also used:** PostgreSQL · MySQL · Prisma · REST APIs · testing and CI  
+**Foundational:** Python for ML and Data Engineering · basic C++
 
 ## Selected projects
 
-### 01 · Digital-E Shop
-*Full-stack e-commerce · Graduation project, independently maintained*
+### Digital-E Shop
+*Electronics commerce · Graduation project, independently maintained*
 
-An electronics storefront and admin dashboard for product discovery, checkout, inventory, payments, and order management.
+A storefront and admin dashboard for product discovery, checkout, inventory, payments, and order management.
 
-**Stack:** React · TypeScript · NestJS · MySQL · Firebase
+**[GitHub ↗](https://github.com/memories-quy-2002/digital-e-shop)** · **[Live demo ↗](https://digital-e.vercel.app/)** · **[Engineering case study ↗](https://www.nguyenmanhphuquy.info/case-studies/digital-e-shop/)** · **[CI ↗](https://github.com/memories-quy-2002/digital-e-shop/actions/workflows/ci.yml)** · **[Guided demo ↗](https://github.com/memories-quy-2002/digital-e-shop/blob/main/docs/DEMO.md)**
 
-**[GitHub ↗](https://github.com/memories-quy-2002/digital-e-shop)** &nbsp; · &nbsp; **[Live demo ↗](https://digital-e.vercel.app/)**
+### Food Recipes
+*Recipe platform · Internship-origin project, independently maintained*
 
-### 02 · Food Recipes
-*Full-stack recipe platform · Internship-origin project, independently maintained*
+A recipe platform connecting discovery, meal planning, shopping lists, pantry management, and cooking history.
 
-A connected cooking workspace for recipe discovery, meal planning, shopping lists, pantry management, and cooking history.
+**[GitHub ↗](https://github.com/memories-quy-2002/Food-recipes)** · **[Live demo ↗](https://foodrecipes1.vercel.app/)** · **[Engineering case study ↗](https://www.nguyenmanhphuquy.info/case-studies/food-recipes/)** · **[Quality gates ↗](https://github.com/memories-quy-2002/Food-recipes/actions/workflows/quality-gates.yml)**
 
-**Stack:** React · NestJS · PostgreSQL · Prisma · TanStack Query
+### eCoffee
+*Coffee-franchise supply chain · Three-person team mock project at FPT Software*
 
-**[GitHub ↗](https://github.com/memories-quy-2002/Food-recipes)** &nbsp; · &nbsp; **[Live demo ↗](https://foodrecipes1.vercel.app/)**
-
-### 03 · eCoffee
-*Coffee franchise supply chain · Team project at FPT Software*
-
-A service-based franchise platform. My contributions focused on the **Warehouse, Inventory, Supplier, and Franchise** backend services.
-
-**Stack:** NestJS · PostgreSQL · Kafka · gRPC
+Contributed to four of 13 functional modules: Warehouse, Inventory, Supplier, and Franchise.
 
 **[Project website ↗](https://ecoffee.cloud/)**
 
-### 04 · Cinema Booking
-*Cinema management · Coursework / early development*
+### Cinema Booking
+*Coursework / early development*
 
-A cinema booking concept. Its source repository is **private** and the current application remains at an early scaffold stage.
+A cinema booking concept. Its source repository is private and the current application remains at an early scaffold stage.
 
 **Stack:** React · TypeScript · Vite · *Private repository*
+
+## Experience
+
+### FPT Software · Fresher Node.js Developer
+*Apr–Oct 2026*
+
+Contributed to four of 13 functional modules—Warehouse, Inventory, Supplier, and Franchise—in a coffee-franchise supply-chain mock project with a three-person Scrum team.
+
+### TMA Solutions · Front-end Developer Intern
+*Sep–Dec 2023*
+
+Built and maintained responsive React interfaces, and contributed to frontend defect, performance, and accessibility improvements.
+
+<p align="center"><sub>Currently pursuing a Master's in Computer Science at HCMUT.</sub></p>
 
 ## Current focus
 
