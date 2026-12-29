@@ -2,12 +2,13 @@
   <picture>
     <source media="(max-width: 640px)" srcset="./assets/hero-mobile.svg" />
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero.svg" />
-    <img src="./assets/tech-universe-hero-v2.gif" alt="Nguyen Manh Phu Quy — Full-stack Developer. Tech Universe banner." width="100%" />
+    <img src="./assets/hero.svg" alt="Nguyen Manh Phu Quy - Full-stack Developer. Tech Universe banner." width="100%" />
   </picture>
 </p>
 
 <p align="center">
   <a href="https://www.nguyenmanhphuquy.info/"><strong>Explore my portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.nguyenmanhphuquy.info/assets/documents/NguyenManhPhuQuy_SoftwareEngineer_CV.pdf"><strong>View CV ↗</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/memories2002/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
   <a href="mailto:manhphuquynguyen@gmail.com"><strong>Email ↗</strong></a>
 </p>
@@ -18,9 +19,21 @@
 
 I'm **Nguyen Manh Phu Quy**, a full-stack developer interested in building software that works well at every layer — from intuitive interfaces to reliable backend services.
 
-I work with **TypeScript, React, Node.js, and NestJS**. My experience spans frontend development at **TMA Solutions** and backend-focused work at **FPT Software**. I'm currently pursuing a **Master's in Computer Science at HCMUT**.
+I work with **TypeScript, React, Node.js, and NestJS**. I completed a **Fresher Node.js Developer** role at **FPT Software** and a **Front-end Developer internship** at **TMA Solutions**. I'm currently pursuing a **Master's in Computer Science at HCMUT**.
 
 I care about **clear architecture, practical trade-offs, meaningful tests, and continuous learning**.
+
+## Experience
+
+### FPT Software · Fresher Node.js Developer
+*Apr–Oct 2026*
+
+Contributed to four services in a 13-service coffee-franchise supply-chain mock project with a three-person Scrum team.
+
+### TMA Solutions · Front-end Developer Intern
+*Sep–Dec 2023*
+
+Built and maintained responsive React interfaces, and contributed to frontend defect, performance, and accessibility improvements.
 
 <p align="center">
   <picture>
@@ -52,9 +65,9 @@ A connected cooking workspace for recipe discovery, meal planning, shopping list
 **[GitHub ↗](https://github.com/memories-quy-2002/Food-recipes)** &nbsp; · &nbsp; **[Live demo ↗](https://foodrecipes1.vercel.app/)**
 
 ### 03 · eCoffee
-*Coffee franchise supply chain · Team project at FPT Software*
+*Coffee franchise supply chain · Team mock project at FPT Software*
 
-A service-based franchise platform. My contributions focused on the **Warehouse, Inventory, Supplier, and Franchise** backend services.
+A service-based franchise mock system. My contributions focused on the **Warehouse, Inventory, Supplier, and Franchise** backend services.
 
 **Stack:** NestJS · PostgreSQL · Kafka · gRPC
 
